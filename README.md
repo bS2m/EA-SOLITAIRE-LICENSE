@@ -1,0 +1,2 @@
+# EA-SOLITAIRE-LICENSE
+Database lisensi EA SOLITAIRE
